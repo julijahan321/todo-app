@@ -1,0 +1,105 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+}
+
+/* Full height for vertical centering */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+/* Body base style */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+}
+
+/* Center content vertically & horizontally */
+.center {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;   /* vertical center */
+  align-items: center;       /* horizontal center */
+  gap: 12px;
+}
+
+/* App title */
+h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+/* Input fields */
+input[type="text"],
+input[type="password"] {
+  width: 220px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Buttons */
+button {
+  padding: 10px 22px;
+  margin-top: 10px;
+  cursor: pointer;
+  border: none;
+  background-color: #000;
+  color: #fff;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #333;
+}
+
+/* Error message */
+.error {
+  color: red;
+  font-size: 14px;
+}
+
+/* Todo & Completed list container */
+.todo-list,
+.completed-list {
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+/* Todo item */
+.item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: #fff;
+}
+
+/* Completed item */
+.done {
+  color: green;
+  border-color: green;
+  background-color: #e6ffe6;
+}
+
+/* Mobile responsive */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 32px;
+  }
+
+  input[type="text"],
+  input[type="password"],
+  .todo-list,
+  .completed-list {
+    width: 90%;
+  }
+}
